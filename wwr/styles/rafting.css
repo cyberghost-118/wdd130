@@ -341,3 +341,253 @@ footer .socials img {
     grid-template-columns: 1fr;
   }
 }
+
+
+
+
+
+
+header {
+    background-color: #003049; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    max-height: 70px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+    background-color: #d62828; 
+    border-radius: 5px;
+}
+
+
+.hero-container {
+    position: relative;
+    text-align: center;
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-msg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 48, 73, 0.85); 
+    border-radius: 10px;
+    color: #ffffff;
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: #f77f00; 
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.cta-btn:hover {
+    background-color: #d62828;
+}
+
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card-box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-box h2, .card-box p, .msg-box p {
+    padding: 0 15px 15px 15px;
+}
+
+.msg-box {
+    background-color: #eae2b7;
+    padding: 20px;
+    border-radius: 8px;
+    align-self: center;
+}
+
+
+/* --- Add this to your existing styles to style the Newsletter Section --- */
+
+.newsletter-section {
+    background-color: #f0f4f8;
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap; /* Keeps it responsive on small mobile displays */
+    margin-top: 20px;
+}
+
+.newsletter-form input {
+    padding: 12px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    min-width: 250px;
+}
+
+.submit-btn {
+    background-color: #f77f00; /* Secondary/CTA Accent */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #d62828;
+}
+
+
+
+footer {
+    background-color: #003049;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+
+.trips-intro {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f0f4f8;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.trip-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.trip-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.trip-info {
+    padding: 20px;
+}
+
+.trip-badge {
+    display: inline-block;
+    background-color: #003049;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+.table-section {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.table-container {
+    overflow-x: auto; 
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+    background-color: #003049;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+
+.booking-cta {
+    background-color: #eae2b7;
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 60px;
+}
+
